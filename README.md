@@ -1,10 +1,13 @@
 # Filament Translation Manager
 
 [![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/badges/StandWithUkraine.svg)](https://stand-with-ukraine.pp.ua)
+[![Latest Version on Packagist](https://img.shields.io/packagist/v/asignua/filament-translation-manager.svg?style=flat-square)](https://packagist.org/packages/asignua/filament-translation-manager)
+[![Tests](https://img.shields.io/github/actions/workflow/status/asignua/filament-translation-manager/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/asignua/filament-translation-manager/actions/workflows/tests.yml)
+[![Total Downloads](https://img.shields.io/packagist/dt/asignua/filament-translation-manager.svg?style=flat-square)](https://packagist.org/packages/asignua/filament-translation-manager)
+[![License](https://img.shields.io/packagist/l/asignua/filament-translation-manager.svg?style=flat-square)](https://github.com/asignua/filament-translation-manager/blob/main/LICENSE.md)
+[![Plumb score](https://plumbphp.dev/badges/asignua/filament-translation-manager/composite.svg)](https://plumbphp.dev/asignua/filament-translation-manager)
 
 <img class="filament-hidden" src="https://raw.githubusercontent.com/asignua/filament-translation-manager/v1.0.0/art/cover.jpg" alt="Filament Translation Manager">
-
-[![Tests](https://img.shields.io/github/actions/workflow/status/asignua/filament-translation-manager/tests.yml?branch=main&label=tests)](https://github.com/asignua/filament-translation-manager/actions/workflows/tests.yml)
 
 Edit every `__('...')` string of your Laravel app from the Filament panel, per language, without a deploy. Texts live in the
 database ([spatie/laravel-translation-loader](https://github.com/spatie/laravel-translation-loader)) and **override** the lang
@@ -258,6 +261,8 @@ See [CHANGELOG.md](CHANGELOG.md).
 - [Rich Editor Toolkit](https://filamentphp.com/plugins/asign-rich-editor-toolkit) — paste cleanup, attributes and video links in the rich editor
 
 All plugins: <https://filamentphp.com/plugins?q=asign>
+
+Catalogue of free and commercial plugins: <https://asign.tech/en/plugins>
 
 ## License
 
