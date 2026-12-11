@@ -32,7 +32,7 @@ same gate and the same config keys, so an existing project moves over without to
 
 ## Screenshots
 
-![The translations table](https://raw.githubusercontent.com/asignua/filament-translation-manager/v1.0.0/art/table.jpg)
+![The translations table with English, Ukrainian and German columns, missing translations marked, and Quick translate, Scan code, Export and Import buttons](https://raw.githubusercontent.com/asignua/filament-translation-manager/v1.0.0/art/table.jpg)
 ![The language switcher in the top bar](https://raw.githubusercontent.com/asignua/filament-translation-manager/v1.0.0/art/switcher.jpg)
 ![Quick translate](https://raw.githubusercontent.com/asignua/filament-translation-manager/v1.0.0/art/quick-translate.jpg)
 
